@@ -1,4 +1,4 @@
-# rebuild.sh
+# rebuild.sh - A Shell Script To Rebuild Core Files Needed By PowerBI To Update Our Dashboard
 
 Rebuilds the price and cost data that feeds the Power BI dashboard, for a single business date or for a range of dates.
 
@@ -28,6 +28,7 @@ The order matters. The master data (items, vendors, vendor-items, categories) is
 ## Usage
 
 ```sh
+# The script is located on the sg-as400g server in the /opt/bi directory, and it places the processed file in the directory named "Results"
 # Rebuild a single date
 ./rebuild.sh 20261130
 
